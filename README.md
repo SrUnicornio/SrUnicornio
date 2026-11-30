@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/álvaro-pérez-ramos-868692180/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:alvaro18012004@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:al.pera2515@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://www.github.com/SrUnicornio" target="_blank" rel="noreferrer"><img src="https://img.shields.io/github/followers/SrUnicornio?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917" /></a>
 </p>
 
