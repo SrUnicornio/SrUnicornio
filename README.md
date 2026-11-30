@@ -50,5 +50,5 @@
 ### 📫 Contacto
 
 - LinkedIn: [Álvaro Pérez Ramos](https://www.linkedin.com/in/álvaro-pérez-ramos-868692180/)
-- Correo: alvaro18012004@gmail.com
+- Correo: al.pera2515@gmail.com
 - GitHub: [@SrUnicornio](https://github.com/SrUnicornio)
